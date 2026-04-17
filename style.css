@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e9a184;
+  color: #0a0408;
+  min-height: 100vh;
+}
+
+#appTitle {
+  text-align: center;
+  padding: 20px 0 10px;
+  font-family: "Staatliches", sans-serif;
+  font-size: 80px;
+  letter-spacing: 2px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row-reverse;
+  max-width: 90%;
+  margin: 10px auto 0;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* --- Search Panel --- */
+.search {
+  width: 250px;
+  flex-shrink: 0;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 20px;
+}
+
+#genreForm {
+  font-family: "Fredoka One", sans-serif;
+}
+
+label {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 8px;
+  font-family: "Fredoka One", sans-serif;
+}
+
+select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* --- Buttons --- */
+#playBtn {
+  width: 100%;
+  font-size: 22px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: #b97828;
+  color: #fdc238;
+  cursor: pointer;
+  font-family: "Fredoka One", sans-serif;
+  transition: background-color 0.2s;
+}
+
+#playBtn:hover {
+  background-color: #9e6520;
+}
+
+#likeOrDislikeBtns {
+  width: 100%;
+}
+
+#likeBtn {
+  width: 100%;
+  padding: 10px;
+  font-size: 22px;
+  border-radius: 10px;
+  border: none;
+  background-color: #249e57;
+  color: #fff;
+  cursor: pointer;
+  font-family: "Fredoka One", sans-serif;
+  transition: background-color 0.2s;
+}
+
+#likeBtn:hover {
+  background-color: #1a7a42;
+}
+
+/* --- Movie Display --- */
+#movieInfo {
+  flex: 1;
+  display: flex;
+  margin: 20px 0;
+  gap: 20px;
+}
+
+#moviePoster,
+#movieText {
+  width: 50%;
+}
+
+img#moviePoster {
+  width: 85%;
+  height: auto;
+  display: block;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+#movieText {
+  font-family: "Questrial", sans-serif;
+  color: #fefbea;
+  line-height: 1.4;
+  padding: 10px 0;
+}
+
+#movieTitle {
+  font-size: 42px;
+  padding: 0 0 20px 0;
+  line-height: 1.1;
+}
+
+#movieOverview {
+  font-size: 18px;
+  line-height: 1.6;
+}
